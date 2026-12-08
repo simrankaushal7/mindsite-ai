@@ -23,7 +23,7 @@ class MindSite_AI_Ajax_Handler {
             wp_send_json_error(array('message' => 'Message cannot be empty.'));
         }
 
-        $api_key = get_option('my_ai_groq_api_key', '');
+        $api_key = get_option('mindsite_ai_groq_api_key', '');
 
         if (empty($api_key)) {
             wp_send_json_error(array('message' => 'Groq API key is not configured in admin settings.'));

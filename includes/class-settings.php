@@ -11,7 +11,7 @@ class MindSite_AI_Settings {
     }
 
     public function register_settings() {
-        register_setting('mindsite_ai_options_group', 'my_ai_groq_api_key');
+        register_setting('mindsite_ai_options_group', 'mindsite_ai_groq_api_key');
     }
 
     public function add_admin_menu_bar() {
